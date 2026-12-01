@@ -47,6 +47,6 @@ Los cuatro archivos se cargan con `defer` en el orden storage → api → ui →
 - **JSONPlaceholder** (sin llave): `GET https://jsonplaceholder.typicode.com/users`
 - Se usa solo para llenar el select "Compa de viaje" con el nombre de cada usuario. La opción "Fui solo" siempre está disponible, incluso si la API falla.
 
-## Uso de inteligencia artificial
+Uso de inteligencia artificial
 
-Esta aplicación se armó con ayuda de inteligencia artificial (Claude). La IA propuso la primera versión: la organización en cuatro archivos JavaScript, las validaciones del formulario, la lista de compas con fetch y la persistencia en localStorage. Después el código se revisó y se ajustó. Las pruebas con respuestas simuladas se hicieron en el navegador. La prueba con la API real de JSONPlaceholder y la publicación en GitHub Pages todavía están pendientes. Debo poder explicar y modificar cada parte del código.
+Esta aplicación se desarrolló con apoyo de inteligencia artificial (Claude). La IA colaboró en la propuesta inicial de la estructura del proyecto, las validaciones del formulario, la consulta de datos mediante fetch y el almacenamiento de información en localStorage. Posteriormente, el código fue revisado, probado y ajustado para cumplir con los requisitos de la práctica. También se realizaron pruebas de funcionamiento con la API real de JSONPlaceholder. La inteligencia artificial fue utilizada como herramienta de apoyo durante el desarrollo, y es mi responsabilidad comprender el funcionamiento de cada parte del código y poder explicarlo y modificarlo.
