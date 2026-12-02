@@ -5,7 +5,7 @@ Aplicación web para registrar las sodas que Trueno, un perezoso costarricense, 
 ## Enlaces
 
 - **Sitio publicado (GitHub Pages):** 
-- **Repositorio público:** github.com/ivanniajimenez21-ctrl/pasaporte-gallo-pinto
+- **Repositorio público:** https://ivanniajimenez21-ctrl.github.io/pasaporte-gallo-pinto/
 
 ## Cómo usar la app
 
