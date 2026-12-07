@@ -4,8 +4,8 @@ Aplicación web para registrar las sodas que Trueno, un perezoso costarricense, 
 
 ## Enlaces
 
-- **Sitio publicado (GitHub Pages):** 
-- **Repositorio público:**https://ivanniajimenez21-ctrl.github.io/pasaporte-gallo-pinto/
+- **Sitio publicado (GitHub Pages):**https://ivanniajimenez21-ctrl.github.io/pasaporte-gallo-pinto/ 
+- **Repositorio público:**https://github.com/ivanniajimenez21-ctrl/pasaporte-gallo-pinto
 ## Cómo usar la app
 
 1. Escribí el nombre de la soda, elegí la provincia, escribí el plato que pidió y poné la calificación (de 1 a 5).
