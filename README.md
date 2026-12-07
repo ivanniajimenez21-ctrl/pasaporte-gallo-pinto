@@ -3,9 +3,9 @@
 Aplicación web para registrar las sodas que Trueno, un perezoso costarricense, visita en las siete provincias. Por cada soda se guarda con quién fue, qué comió, qué nota le puso y si volvería. La página muestra cuántas sodas lleva, su calificación promedio y cuántas provincias ya tienen sello.
 
 ## Enlaces
+- *Sitio publicado:* [Abrir el Pasaporte](https://ivanniajimenez21-ctrl.github.io/pasaporte-gallo-pinto/)
+- *Repositorio:* [Ver el código](https://github.com/ivanniajimenez21-ctrl/pasaporte-gallo-pinto)
 
-- **Sitio publicado (GitHub Pages):**https://ivanniajimenez21-ctrl.github.io/pasaporte-gallo-pinto/ 
-- **Repositorio público:**https://github.com/ivanniajimenez21-ctrl/pasaporte-gallo-pinto
 ## Cómo usar la app
 
 1. Escribí el nombre de la soda, elegí la provincia, escribí el plato que pidió y poné la calificación (de 1 a 5).
